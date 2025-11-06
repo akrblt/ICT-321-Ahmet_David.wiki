@@ -14,6 +14,10 @@ Fonction : ".get()"
 (/:le_nom_prix_pizza_du_jour)
 #
 
+## Affichage ingredients du pizza
+<img width="299" height="190" alt="Screen Shot 06 11 2025 at 12 01" src="https://github.com/user-attachments/assets/be18cb40-e5f8-4794-94a4-1703011d5b67" />
+(/:ingredients_du_pizza)
+
 ## Afficher une pizza spécifique
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" />
 (/:id)
