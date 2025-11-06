@@ -7,7 +7,9 @@ Fonction : ".get()"
 ## Affichage de la pizza du jour
 <img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" />
 (/:pizzadujour)
-
+## Affichage son nom et prix
+<img width="312" height="236" alt="Screen Shot 06 11 2025 at 11 58" src="https://github.com/user-attachments/assets/ac19c177-4cf8-402c-9efd-a4a53b590631" />
+(/:le_nom_prix_pizza_du_jour)
 ## Afficher une pizza spécifique
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" />
 (/:id)
