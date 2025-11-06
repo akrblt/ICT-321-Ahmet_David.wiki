@@ -10,7 +10,8 @@ Fonction : ".get()"
 #
 
 ## Affichage son nom et prix
-<img width="312" height="236" alt="Screen Shot 06 11 2025 at 11 58" src="https://github.com/user-attachments/assets/ac19c177-4cf8-402c-9efd-a4a53b590631" />
+<img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" />
+
 (/:pizzadujour/nom)
 #
 
