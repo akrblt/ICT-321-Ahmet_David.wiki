@@ -8,6 +8,10 @@ Route : /pizzadujour
 <img width="426" height="234" alt="image" src="https://github.com/user-attachments/assets/74da3679-a2cb-43c8-af3f-c94aeb432ac0" /><br>
 Route : /pizzas
 
+### Afficher les ingrédients de toutes les pizzas
+<img width="116" height="42" alt="image" src="https://github.com/user-attachments/assets/ba9216ab-c2e0-4d4f-a453-8eb2c17aeecd" /><br>
+Route : /pizzas/ingredients
+
 ## Afficher une pizza spécifique
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" /><br>
 Route : /pizzas/:id
