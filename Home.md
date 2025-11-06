@@ -11,7 +11,7 @@ Fonction : ".get()"
 
 ## Affichage son nom et prix
 <img width="312" height="236" alt="Screen Shot 06 11 2025 at 11 58" src="https://github.com/user-attachments/assets/ac19c177-4cf8-402c-9efd-a4a53b590631" />
-(/:le_nom_prix_pizza_du_jour)
+(/:pizzadujour/nom)
 #
 
 ## Affichage ingredients du pizza
