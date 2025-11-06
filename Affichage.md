@@ -1,35 +1,37 @@
 # Affichage
 Fonction : ".get()"
 ## Affichage de la pizza du jour
-<img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" />
-(/:pizzadujour)
-#
+<img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" /><br>
+Route : /:pizzadujour
 
-## Affichage son nom
-<img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" />
+## Affichage de son nom
+<img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" /><br>
+Route : /:pizzadujour/nom
 
-(/:pizzadujour/nom)
-#
+## Affichage de son prix
+<img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" /><br>
+Route : /:pizzadujour/prix
 
-## Affichage son prix
-<img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" />
-(/:pizzadujour/prix)
-
-## Affichage ingredients pizza du jour
-<img width="259" height="132" alt="Screen Shot 06 11 2025 at 12 07" src="https://github.com/user-attachments/assets/82b5aece-4b6a-4143-a55e-49c9209a62ec" />
-
-(/:pizzadujour/ingredients)
+## Affichage des ingredients de la pizza du jour
+<img width="259" height="132" alt="Screen Shot 06 11 2025 at 12 07" src="https://github.com/user-attachments/assets/82b5aece-4b6a-4143-a55e-49c9209a62ec" /><br>
+Route : /:pizzadujour/ingredients
 
 
-## Afficher toutes les pizzas
+## Affichage de toutes les pizzas
 <img width="426" height="234" alt="image" src="https://github.com/user-attachments/assets/74da3679-a2cb-43c8-af3f-c94aeb432ac0" /><br>
 Route : /pizzas
 
-### Afficher les ingrédients de toutes les pizzas
+### Affichage des noms de toutes les pizzas
+Route : /pizzas/noms
+
+### Affichage des ingrédients de toutes les pizzas
 <img width="116" height="42" alt="image" src="https://github.com/user-attachments/assets/ba9216ab-c2e0-4d4f-a453-8eb2c17aeecd" /><img width="354" height="57" alt="image" src="https://github.com/user-attachments/assets/ca4c8978-ddda-4e62-99af-75c7223cad3c" /><br>
 Route : /pizzas/ingredients
 
-## Afficher une pizza spécifique
+### Affichage du prix de toutes les pizzas
+Route : /pizzas/prix
+
+## Affichage d'une pizza spécifique
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" /><br>
 Route : /pizzas/:id
 
