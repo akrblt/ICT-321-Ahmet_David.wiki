@@ -4,15 +4,15 @@ Fonction : ".get()"
 <img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" /><br>
 Route : /:pizzadujour
 
-## Affichage de son nom
+### Affichage de son nom
 <img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" /><br>
 Route : /:pizzadujour/nom
 
-## Affichage de son prix
+### Affichage de son prix
 <img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" /><br>
 Route : /:pizzadujour/prix
 
-## Affichage des ingredients de la pizza du jour
+### Affichage des ingredients de la pizza du jour
 <img width="259" height="132" alt="Screen Shot 06 11 2025 at 12 07" src="https://github.com/user-attachments/assets/82b5aece-4b6a-4143-a55e-49c9209a62ec" /><br>
 Route : /:pizzadujour/ingredients
 
