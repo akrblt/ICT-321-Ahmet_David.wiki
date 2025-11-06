@@ -22,6 +22,7 @@ Route : /:pizzadujour/ingredients
 Route : /pizzas
 
 ### Affichage de leurs noms
+<img width="147" height="34" alt="image" src="https://github.com/user-attachments/assets/3273c64d-81e6-4dc8-b395-001c1897745f" /> <br>
 Route : /pizzas/noms
 
 ### Affichage de leurs ingrédients
