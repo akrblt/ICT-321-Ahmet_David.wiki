@@ -28,6 +28,7 @@ Route : /pizzas
 Route : /pizzas/noms
 
 ### Affichage de leurs ingrédients
+<img width="211" height="124" alt="image" src="https://github.com/user-attachments/assets/2c685251-f122-4ab5-bf14-5a47c993c11e" />
 <img width="116" height="42" alt="image" src="https://github.com/user-attachments/assets/ba9216ab-c2e0-4d4f-a453-8eb2c17aeecd" /> <img width="354" height="57" alt="image" src="https://github.com/user-attachments/assets/ca4c8978-ddda-4e62-99af-75c7223cad3c" /><br>
 Route : /pizzas/ingredients
 
