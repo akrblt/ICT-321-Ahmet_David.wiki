@@ -33,6 +33,7 @@ Route : /pizzas/noms
 Route : /pizzas/ingredients
 
 ### Affichage de leur prix
+<img width="43" height="35" alt="image" src="https://github.com/user-attachments/assets/3a09ceb1-62e5-4eff-a61a-493c888a29ba" />
 <img width="65" height="41" alt="image" src="https://github.com/user-attachments/assets/737324ac-ec8e-4fb8-8f89-a05b4a7d074c" /> <img width="43" height="36" alt="image" src="https://github.com/user-attachments/assets/dce8a141-e17e-4650-935b-5e3bf95326b8" /><br>
 Route : /pizzas/prix
 
