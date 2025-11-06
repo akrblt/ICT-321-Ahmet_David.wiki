@@ -10,3 +10,6 @@ Path : /:id
 
 <img width="155" height="49" alt="image" src="https://github.com/user-attachments/assets/6ad4c7ee-a290-403a-a1ee-a35c4365d694" /><br>
 Path : /:id/ingredients
+
+<img width="95" height="74" alt="image" src="https://github.com/user-attachments/assets/1af8097e-5b0a-4038-a4f9-305c77e3e693" />
+Path : /:id/prix
