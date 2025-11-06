@@ -3,7 +3,7 @@ Welcome to the ICT-321-Ahmet_David wiki!
 
 # Affichage
 Fonction : ".get()"
-## affichage de la pizza du jour
+## Affichage de la pizza du jour
 <img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" />
 
 
