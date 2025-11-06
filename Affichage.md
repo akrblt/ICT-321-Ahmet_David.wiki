@@ -8,8 +8,10 @@ Path : /pizzadujour
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" /><br>
 Path : /:id
 
+### Afficher leurs ingrédients
 <img width="155" height="49" alt="image" src="https://github.com/user-attachments/assets/6ad4c7ee-a290-403a-a1ee-a35c4365d694" /><br>
 Path : /:id/ingredients
 
+### Afficher leur prix
 <img width="95" height="74" alt="image" src="https://github.com/user-attachments/assets/1af8097e-5b0a-4038-a4f9-305c77e3e693" /><br>
 Path : /:id/prix
