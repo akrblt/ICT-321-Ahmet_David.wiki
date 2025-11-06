@@ -19,7 +19,7 @@ Fonction : ".get()"
 <img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" />
 (/:pizzadujour/prix)
 
-## Affichage ingredients du pizza
+## Affichage ingredients pizza du jour
 <img width="259" height="132" alt="Screen Shot 06 11 2025 at 12 07" src="https://github.com/user-attachments/assets/82b5aece-4b6a-4143-a55e-49c9209a62ec" />
 
 (/:pizzadujour/ingredients)
