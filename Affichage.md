@@ -18,7 +18,8 @@ Route : /:pizzadujour/ingredients
 
 
 ## Affichage de toutes les pizzas
-<img width="426" height="234" alt="image" src="https://github.com/user-attachments/assets/74da3679-a2cb-43c8-af3f-c94aeb432ac0" /><br>
+<img width="246" height="179" alt="image" src="https://github.com/user-attachments/assets/60a1d7bf-4295-4b52-9dc4-4a59995d20d5" />
+ <img width="426" height="234" alt="image" src="https://github.com/user-attachments/assets/74da3679-a2cb-43c8-af3f-c94aeb432ac0" /><br>
 Route : /pizzas
 
 ### Affichage de leurs noms
