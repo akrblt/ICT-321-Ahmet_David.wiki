@@ -2,16 +2,16 @@
 Fonction : ".get()"
 ## Affichage de la pizza du jour
 <img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" /><br>
-Path : /pizzadujour
+Route : /pizzadujour
 
 ## Afficher une pizza spécifique
 <img width="488" height="128" alt="image" src="https://github.com/user-attachments/assets/27b86adf-75ff-4e79-a9b1-259f264d3ae4" /><br>
-Path : /:id
+Route : /:id
 
 ### Afficher leurs ingrédients
 <img width="155" height="49" alt="image" src="https://github.com/user-attachments/assets/6ad4c7ee-a290-403a-a1ee-a35c4365d694" /><br>
-Path : /:id/ingredients
+Route : /:id/ingredients
 
 ### Afficher leur prix
 <img width="95" height="74" alt="image" src="https://github.com/user-attachments/assets/1af8097e-5b0a-4038-a4f9-305c77e3e693" /><br>
-Path : /:id/prix
+Route : /:id/prix
