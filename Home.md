@@ -9,11 +9,15 @@ Fonction : ".get()"
 (/:pizzadujour)
 #
 
-## Affichage son nom et prix
+## Affichage son nom
 <img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" />
 
 (/:pizzadujour/nom)
 #
+
+## Affichage son prix
+<img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" />
+(/:pizzadujour/prix)
 
 ## Affichage ingredients du pizza
 <img width="299" height="190" alt="Screen Shot 06 11 2025 at 12 01" src="https://github.com/user-attachments/assets/be18cb40-e5f8-4794-94a4-1703011d5b67" />
