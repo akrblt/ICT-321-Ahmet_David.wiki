@@ -23,7 +23,8 @@ Route : /:pizzadujour/ingredients
 Route : /pizzas
 
 ### Affichage de leurs noms
-<img width="147" height="34" alt="image" src="https://github.com/user-attachments/assets/3273c64d-81e6-4dc8-b395-001c1897745f" /> <img width="127" height="42" alt="image" src="https://github.com/user-attachments/assets/9452bc55-6892-421a-8ff9-81828935f60a" /><br>
+<img width="152" height="34" alt="image" src="https://github.com/user-attachments/assets/8f2494eb-fe63-4d25-b6c3-17e917150d54" />
+ <img width="147" height="34" alt="image" src="https://github.com/user-attachments/assets/3273c64d-81e6-4dc8-b395-001c1897745f" /> <img width="127" height="42" alt="image" src="https://github.com/user-attachments/assets/9452bc55-6892-421a-8ff9-81828935f60a" /><br>
 Route : /pizzas/noms
 
 ### Affichage de leurs ingrédients
