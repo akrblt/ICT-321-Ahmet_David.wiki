@@ -26,10 +26,11 @@ Route : /pizzas
 Route : /pizzas/noms
 
 ### Affichage de leurs ingrédients
-<img width="116" height="42" alt="image" src="https://github.com/user-attachments/assets/ba9216ab-c2e0-4d4f-a453-8eb2c17aeecd" /><img width="354" height="57" alt="image" src="https://github.com/user-attachments/assets/ca4c8978-ddda-4e62-99af-75c7223cad3c" /><br>
+<img width="116" height="42" alt="image" src="https://github.com/user-attachments/assets/ba9216ab-c2e0-4d4f-a453-8eb2c17aeecd" /> <img width="354" height="57" alt="image" src="https://github.com/user-attachments/assets/ca4c8978-ddda-4e62-99af-75c7223cad3c" /><br>
 Route : /pizzas/ingredients
 
 ### Affichage de leur prix
+<img width="65" height="41" alt="image" src="https://github.com/user-attachments/assets/737324ac-ec8e-4fb8-8f89-a05b4a7d074c" /> <br>
 Route : /pizzas/prix
 
 ## Affichage d'une pizza spécifique
