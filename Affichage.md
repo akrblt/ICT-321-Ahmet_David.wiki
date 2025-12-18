@@ -2,19 +2,19 @@
 Fonction : ".get()"
 ## Affichage de la pizza du jour
 <img width="346" height="404" alt="Screen Shot 06 11 2025 at 11 54" src="https://github.com/user-attachments/assets/1709af50-41b7-4f90-8ec0-bd60b9e8c801" /><br>
-Route : /pizzas/pizzadujour
+Route : /pizza-du-jour
 
 ### Affichage de son nom
 <img width="167" height="52" alt="Screen Shot 06 11 2025 at 12 05" src="https://github.com/user-attachments/assets/261fe7be-324d-4c08-b6c7-a129e2501492" /><br>
-Route : /pizzas/pizzadujour/nom
+Route : /pizza-du-jour/nom
 
 ### Affichage de son prix
 <img width="65" height="37" alt="Screen Shot 06 11 2025 at 12 05 - 2" src="https://github.com/user-attachments/assets/52a6dd6e-0fd3-4657-a0db-98537bd7925a" /><br>
-Route : /pizzas/pizzadujour/prix
+Route : /pizza-du-jour/prix
 
 ### Affichage de ses ingredients
 <img width="259" height="132" alt="Screen Shot 06 11 2025 at 12 07" src="https://github.com/user-attachments/assets/82b5aece-4b6a-4143-a55e-49c9209a62ec" /><br>
-Route : /pizzas/pizzadujour/ingredients
+Route : /pizza-du-jour/ingredients
 
 
 ## Affichage de toutes les pizzas
@@ -25,7 +25,7 @@ Route : /pizzas
 ### Affichage de leurs noms
 <img width="152" height="34" alt="image" src="https://github.com/user-attachments/assets/8f2494eb-fe63-4d25-b6c3-17e917150d54" />
  <img width="147" height="34" alt="image" src="https://github.com/user-attachments/assets/3273c64d-81e6-4dc8-b395-001c1897745f" /> <img width="127" height="42" alt="image" src="https://github.com/user-attachments/assets/9452bc55-6892-421a-8ff9-81828935f60a" /><br>
-Route : /pizzas/noms *********  Burda kaldim *************
+Route : /pizzas/noms
 
 ### Affichage de leurs ingrédients
 <img width="211" height="124" alt="image" src="https://github.com/user-attachments/assets/2c685251-f122-4ab5-bf14-5a47c993c11e" />
